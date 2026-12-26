@@ -1,5 +1,9 @@
-"""python -m modules.tts.training.train tts --hours 5 --out ckpt/base.pt | tts --init
-ckpt/base.pt --voice-frac .6 ... | voc --hours 3
+"""Train the speech model (tts) or the vocoder (voc).
+
+    PYTHONPATH=src python -m modules.tts.training.train tts --hours 5 --out ckpt/base.pt
+    PYTHONPATH=src python -m modules.tts.training.train tts --init ckpt/base.pt --voice-frac .6 ...
+    PYTHONPATH=src python -m modules.tts.training.train voc --hours 3
+
 The LR schedule follows wall-clock, so a run ends on budget. Resumes from its own --out file.
 """
 

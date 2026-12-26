@@ -1,5 +1,6 @@
-"""python -m modules.tts.training.evaluate ckpt/base.pt ckpt/voc.pt samples/base -> wavs +
-phoneme error rate as heard by Whisper (0 = perfect)
+"""Wavs + phoneme error rate as heard by Whisper (0 = perfect).
+
+    PYTHONPATH=src python -m modules.tts.training.evaluate ckpt/base.pt ckpt/voc.pt samples/base
 """
 
 import sys

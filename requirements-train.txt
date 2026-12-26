@@ -1,4 +1,4 @@
-# extra packages for modules/*/training (install a CUDA build of torch first)
+# extra packages for src/modules/*/training (install a CUDA build of torch first)
 -r requirements.txt
 faker
 onnx

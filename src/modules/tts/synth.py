@@ -1,6 +1,7 @@
 """The finished voice: text -> audio.
-python -m modules.tts.synth ckpt/ft.pt ckpt/voc_ft.pt artifacts/tts/voice.pt      packs two
-training checkpoints into one voice file
+
+Pack two training checkpoints into one voice file:
+    PYTHONPATH=src python -m modules.tts.synth ckpt/ft.pt ckpt/voc_ft.pt artifacts/tts/voice.pt
 """
 
 import re

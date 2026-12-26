@@ -1,5 +1,10 @@
-"""python data.py synth N | real   ->  pages/*.pkl : list of dict(img=jpg/png bytes,
-segs=[{text,tags,quad}], known=[field ids labelled in this source])
+"""Build the training pages.
+
+    PYTHONPATH=src python -m modules.ocr.training.data synth N
+    PYTHONPATH=src python -m modules.ocr.training.data real
+
+Writes pages/*.pkl: a list of dict(img=jpg/png bytes, segs=[{text,tags,quad}],
+known=[field ids labelled in this source]).
 """
 
 import sys

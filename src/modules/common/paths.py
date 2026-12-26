@@ -2,7 +2,8 @@
 
 import os
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# this file is <root>/src/modules/common/paths.py
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 ARTIFACTS = os.path.join(ROOT, 'artifacts')
 OUTPUTS = os.path.join(ROOT, 'outputs')
 SAMPLES = os.path.join(ROOT, 'samples')

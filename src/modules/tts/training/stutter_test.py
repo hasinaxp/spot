@@ -1,5 +1,6 @@
-"""python -m modules.tts.training.stutter_test a.pt [b.pt]  -> repeats and mid-sentence pauses
-per model on the same sentences and seeds
+"""Repeats and mid-sentence pauses per model on the same sentences and seeds.
+
+    PYTHONPATH=src python -m modules.tts.training.stutter_test a.pt [b.pt]
 """
 
 import sys

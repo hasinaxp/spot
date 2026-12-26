@@ -1,5 +1,6 @@
-"""End-to-end score on held-out REAL documents: page image in, JSON out. python -m
-modules.ocr.training.evaluate [n per set] [--torch]
+"""End-to-end score on held-out REAL documents: page image in, JSON out.
+
+    PYTHONPATH=src python -m modules.ocr.training.evaluate [n per set] [--torch]
 """
 
 import os

@@ -101,19 +101,19 @@ flowchart TB
 
 ## Layout
 
-    src/              cli.py (commands), tui.py (terminal app)
-    modules/tts/      speech; training/ has the data and training scripts
-    modules/ocr/      documents; training/ likewise
-    modules/common/   paths, audio playback, virtualenv handling
-    samples/          one input for each
-    docs/             pictures for this README
-    artifact_dumps/   models in pieces small enough for git
-    artifacts/        finished models, built by setup.py (not in git)
-    tests/            python tests/test_ocr_rules.py
+    src/                  cli.py (commands), tui.py (terminal app)
+    src/modules/tts/      speech; training/ has the data and training scripts
+    src/modules/ocr/      documents; training/ likewise
+    src/modules/common/   paths, audio playback, virtualenv handling
+    samples/              one input for each
+    docs/                 pictures for this README
+    artifact_dumps/       models in pieces small enough for git
+    artifacts/            finished models, built by setup.py (not in git)
+    tests/                python tests/test_ocr_rules.py
 
 ## Training
 
-Needs a GPU and `requirements-train.txt`. Run from this folder, for example `python -m modules.ocr.training.train find`, or `bash modules/tts/training/run.sh`. After training, `python3 setup.py --pack` cuts the new models into `artifact_dumps/`.
+Needs a GPU and `requirements-train.txt`. Run from this folder, for example `PYTHONPATH=src python -m modules.ocr.training.train find`, or `bash src/modules/tts/training/run.sh`. After training, `python3 setup.py --pack` cuts the new models into `artifact_dumps/`.
 
 ## License
 

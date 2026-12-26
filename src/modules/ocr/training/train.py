@@ -1,4 +1,7 @@
-"""python train.py find|read --min 20 --out ckpt/find.pt   (LR follows the clock)"""
+"""Train the line finder or the reader (LR follows the clock).
+
+    PYTHONPATH=src python -m modules.ocr.training.train find|read --min 20 --out ckpt/find.pt
+"""
 
 import argparse
 import glob
