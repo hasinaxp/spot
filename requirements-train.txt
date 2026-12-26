@@ -1,0 +1,10 @@
+# extra packages for modules/*/training (install a CUDA build of torch first)
+-r requirements.txt
+faker
+onnx
+pillow
+pyarrow
+rapidfuzz
+reportlab
+transformers
+wordfreq

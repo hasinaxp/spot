@@ -1,0 +1,20 @@
+# built by setup.py from artifact_dumps/
+artifacts/
+# private or historical: voice recordings, old voices, checkpoints
+archive/
+outputs/
+# training work folders
+/data/
+/data_best/
+/raw/
+/real/
+/pages/
+/gf/
+/ckpt/
+/logs/
+env.sh
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+*:Zone.Identifier

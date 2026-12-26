@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "tts/voice.pt",
+      "size": 58705424,
+      "sha256": "b1e9377780dde2805219696e7da3fca50cb8c02f9ae7fa035a44a9b1f0943a5b",
+      "gzip": false,
+      "parts": [
+        {
+          "name": "tts_voice.pt.part00",
+          "sha256": "7c9969dbaa5cdc14dcc6d508f0e8489b57b9a87a97d5081bd48e042c253df469"
+        },
+        {
+          "name": "tts_voice.pt.part01",
+          "sha256": "8bda8a95518707abb2665819561b3ffe263fb1592e6aae905ec82ffabf53a34d"
+        }
+      ]
+    },
+    {
+      "path": "tts/lexicon.json",
+      "size": 45638104,
+      "sha256": "85c1a0254d9f42510c06d7ad712ef4e73d73e804edde1f1b4458620d29150f05",
+      "gzip": true,
+      "parts": [
+        {
+          "name": "tts_lexicon.json.part00",
+          "sha256": "a0b47902330d5f24fcf3eaf46cd2899fe64b17d3f4c6753aafd517bc7fdcfb65"
+        }
+      ]
+    },
+    {
+      "path": "ocr/find.onnx",
+      "size": 4774345,
+      "sha256": "f59e2d5fe138f80b57cb313b2dbcfc70b7353cf0df88f24704021d755bd91359",
+      "gzip": false,
+      "parts": [
+        {
+          "name": "ocr_find.onnx.part00",
+          "sha256": "f59e2d5fe138f80b57cb313b2dbcfc70b7353cf0df88f24704021d755bd91359"
+        }
+      ]
+    },
+    {
+      "path": "ocr/read.onnx",
+      "size": 20075708,
+      "sha256": "609951fdfd47d6d454b1a14f8868369bfab2867eb44ee42fa9ee15170074d66d",
+      "gzip": false,
+      "parts": [
+        {
+          "name": "ocr_read.onnx.part00",
+          "sha256": "609951fdfd47d6d454b1a14f8868369bfab2867eb44ee42fa9ee15170074d66d"
+        }
+      ]
+    },
+    {
+      "path": "ocr/read2.onnx",
+      "size": 8669546,
+      "sha256": "f4dd9e50270f537f870b2bceb5ed86bb14118b62d0ea67a0e27b1b2f7d3ba29c",
+      "gzip": false,
+      "parts": [
+        {
+          "name": "ocr_read2.onnx.part00",
+          "sha256": "f4dd9e50270f537f870b2bceb5ed86bb14118b62d0ea67a0e27b1b2f7d3ba29c"
+        }
+      ]
+    },
+    {
+      "path": "ocr/tag.onnx",
+      "size": 8006350,
+      "sha256": "9ac83b24f956bf661af09e978cc840809092c66192a57bc2db82998d798f7381",
+      "gzip": false,
+      "parts": [
+        {
+          "name": "ocr_tag.onnx.part00",
+          "sha256": "9ac83b24f956bf661af09e978cc840809092c66192a57bc2db82998d798f7381"
+        }
+      ]
+    }
+  ]
+}
